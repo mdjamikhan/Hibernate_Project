@@ -1,0 +1,79 @@
+package com.lpu.dao;
+
+import java.util.List;
+
+import com.lpu.entity.Course;
+import com.lpu.entity.Student;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.EntityManagerFactory;
+import jakarta.persistence.EntityTransaction;
+import jakarta.persistence.Persistence;
+
+public class Coursedao {
+	
+	private EntityManagerFactory emf=Persistence.createEntityManagerFactory("dev");
+	
+	public Course saveCouerse(Course c) {
+		EntityManager  em=emf.createEntityManager();
+		EntityTransaction tr=em.getTransaction();
+		
+		tr.begin();
+		em.persist(c);
+		tr.commit();
+		em.close();
+		return c;
+	}
+	
+	public void updateCourse(int id,String name) {
+		EntityManager  em=emf.createEntityManager();
+		EntityTransaction tr=em.getTransaction();
+		
+		Course cc=em.find(Course.class, id);
+		
+		if(cc!=null) {
+			cc.setCourseName(name);
+			tr.begin();
+			em.persist(cc);
+			tr.commit();
+			em.close();
+			
+			
+		}		
+	}
+	  public List<Student> findAllStudent(int courseId) {
+	        EntityManager em = emf.createEntityManager();
+
+	        Course course = em.find(Course.class, courseId);
+
+	        List<Student> students = null;
+	        if (course != null) {
+	            students = course.getStudents();   
+	        }
+
+	        em.close();
+	        return students;
+	    }
+	  
+	  public void giveCourseToStudent(int Studentid,int courseID) {
+		  
+		 EntityManager em=emf.createEntityManager();
+		 EntityTransaction tr=em.getTransaction();
+		 Student ss=em.find(Student.class, Studentid);
+		 Course cc=em.find(Course.class, courseID);
+		 if(ss!=null && cc!=null) {
+			 tr.begin();
+			 
+			 ss.getCourses().add(cc);
+			 cc.getStudents().add(ss)
+		 }
+		 
+		 
+		  
+		  
+		  
+		  
+		  
+	  }
+
+}

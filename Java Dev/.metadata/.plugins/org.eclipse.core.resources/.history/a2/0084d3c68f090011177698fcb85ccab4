@@ -1,0 +1,39 @@
+package com.lpu.serviceLayer;
+
+import com.lpu.dao.Coursedao;
+import com.lpu.entity.Course;
+
+public class courseService {
+	
+	private Coursedao cours=new Coursedao();
+	
+	public Course addCourse(String name,String trainerName) {
+		if(name==null || trainerName==null) throw new IllegalArgumentException("please put correct Details");
+		
+		Course c=new Course(name,trainerName);
+		return c;
+	}
+	
+	public Course findById(int id) {
+		Course cor=cours.findCourseById(id);
+		if(cor==null) throw new IllegalArgumentException("Course ID is not valid")
+		
+		return cor;
+		
+		
+		
+	}
+	
+	public void UpdateCourse(int id,String name) {
+		 cours.findCourseById(id);
+		 
+		 cours.updateCourse(id, name);
+		
+		 
+		
+		
+	}
+	
+	
+
+}

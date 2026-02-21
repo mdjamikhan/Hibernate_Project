@@ -1,0 +1,27 @@
+package com.lpu.dao;
+
+import com.lpu.entity.Course;
+
+import jakarta.persistence.EntityManager;
+import jakarta.persistence.EntityManagerFactory;
+import jakarta.persistence.EntityTransaction;
+import jakarta.persistence.Persistence;
+
+public class Coursedao {
+	
+	private EntityManagerFactory emf=Persistence.createEntityManagerFactory("dev");
+	
+	public Course saveCouerse(Course c) {
+		EntityManager  em=emf.createEntityManager();
+		EntityTransaction tr=em.getTransaction();
+		
+		tr.begin();
+		em.persist(c);
+		tr.commit();
+		em.close();
+		return c;
+	}
+	
+	public void updateCourse(int id,)
+
+}

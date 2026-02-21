@@ -1,0 +1,11 @@
+package com.lpu;
+
+import org.springframework.stereotype.Component;
+
+@Component(value = "myStudent")
+public class Student {
+	public void study() {
+		System.out.println("Studing");
+	}
+
+}

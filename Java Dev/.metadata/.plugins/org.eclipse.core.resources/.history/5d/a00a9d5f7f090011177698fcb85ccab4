@@ -1,0 +1,15 @@
+package com.lpu.test;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+
+public class DemoTest {
+	
+	@Test
+	public void demo1() {
+		
+		
+		Assertions.assertEquals("jami", "jami");
+	}
+
+}

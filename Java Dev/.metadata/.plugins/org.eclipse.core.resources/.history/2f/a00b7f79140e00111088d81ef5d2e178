@@ -1,0 +1,11 @@
+package com.lpu;
+
+import org.springframework.stereotype.Component;
+
+@Component(value = "myStudent")  // if i not given value it take class name as id as (student) if class is (Student)
+public class Student {
+	public void study() {
+		System.out.println("Studing");
+	}
+
+}

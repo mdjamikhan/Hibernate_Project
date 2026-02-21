@@ -1,0 +1,33 @@
+package com.lpu.test;
+
+import org.junit.jupiter.api.AfterAll;
+import org.junit.jupiter.api.BeforeAll;
+import org.junit.jupiter.api.Test;
+
+public class StudentServiceTest {
+	
+	static StudentServiceTest service=null;
+	
+	@BeforeAll
+	public static void m1() {
+		System.out.println("After all");
+		
+	}
+	@AfterAll
+	public static void m2() {
+		System.out.println("After all");
+		
+	}
+	
+	@Test
+	public void testAge() {
+		
+	}
+	
+	
+	
+ 
+	
+ 	
+
+}

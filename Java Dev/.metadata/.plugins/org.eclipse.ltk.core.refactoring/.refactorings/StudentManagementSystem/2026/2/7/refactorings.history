@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename compilation unit &apos;com.lpu.serviceLayer.courseService.java&apos; to &apos;CourseService.java&apos;&#x0A;- Original project: &apos;StudentManagementSystem&apos;&#x0A;- Original element: &apos;com.lpu.serviceLayer.courseService.java&apos;&#x0A;- Renamed element: &apos;com.lpu.serviceLayer.CourseService.java&apos;" description="Rename compilation unit &apos;courseService.java&apos;" flags="2" id="org.eclipse.jdt.ui.rename.compilationunit" input="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.lpu.serviceLayer{courseService.java" name="CourseService.java" references="false" stamp="1771064905703" version="1.0"/>
+</session>

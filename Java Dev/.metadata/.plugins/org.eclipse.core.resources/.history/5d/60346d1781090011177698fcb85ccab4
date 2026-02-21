@@ -1,0 +1,27 @@
+package com.lpu.test;
+
+import org.junit.jupiter.api.Assertions;
+import org.junit.jupiter.api.Test;
+
+public class DemoTest {
+	
+	@Test
+	public void demo1() {
+		
+		
+		Assertions.assertEquals("jami", "jami");
+	}
+	@Test
+	public void demo2() {
+		Assertions.assertNotNull(null,"value is not nulll");
+	}
+	
+	@Test
+	public void demo3() {
+		Assertions.assertThrows(ArithmeticException.class, ()->{
+			int a=10/0;
+		});
+	}
+	 
+
+}

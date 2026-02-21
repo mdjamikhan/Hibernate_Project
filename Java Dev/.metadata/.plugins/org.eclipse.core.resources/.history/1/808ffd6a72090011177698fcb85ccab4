@@ -1,0 +1,19 @@
+package com.lpu.controllerLayer;
+
+ 
+ 
+import com.lpu.serviceLayer.StudentService;
+
+public class StudentController {
+	private static StudentService Stuservice=new StudentService();
+	public static void main(String[] args) {
+		
+		Stuservice.registerStudent("Jami", 99, 35.55);
+		
+		
+		
+		
+		
+	}
+
+}

@@ -1,0 +1,13 @@
+package com.lp;
+
+import org.springframework.stereotype.Component;
+
+@Component(value = "Emp")
+
+public class Employee {
+	
+	public void start() {
+		System.out.println("employee");
+	}
+
+}

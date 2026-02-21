@@ -1,0 +1,9 @@
+package com.lpu;
+
+import org.springframework.context.annotation.ComponentScan;
+
+@ComponentScan(value = "Employ")
+
+public class Employee {
+
+}
